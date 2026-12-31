@@ -6,7 +6,10 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-  workflow_dispatch:
+  schedule:
+    - cron: "30 3 * * *"  # Daily at 9:00 AM IST
+
+  workflow_dispatch:      # Allows manual execution
 
 jobs:
   automation-tests:
