@@ -61,6 +61,16 @@ jobs:
           API_BASE_URL: https://jsonplaceholder.typicode.com
         run: |
           pytest tests/api/ -v
+
+      - name: Check Azure SQL connectivity
+        env:
+          DB_SERVER: ${{ secrets.DB_SERVER }}
+          DB_PORT: ${{ secrets.DB_PORT }}
+        run: |
+          echo "Checking Azure SQL server connectivity..."
+          echo "Server: $DB_SERVER"
+          echo "Port: $DB_PORT"
+          nc -vz -w 10 "$DB_SERVER" "$DB_PORT"
           
       - name: Run DB tests
         env:
