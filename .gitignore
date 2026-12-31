@@ -1,0 +1,48 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Reports
+reports/*
+!reports/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Test results
+test-results/*
+!test-results/.gitkeep
+
+# Allure results
+allure-results/
+allure-report/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+allure-results/
+allure-report/
+test-results/
+logs/*.log
+.DS_Store
